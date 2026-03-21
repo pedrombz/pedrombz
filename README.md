@@ -37,8 +37,8 @@ Meu objetivo é construir uma carreira sólida na área de dados, atuando com an
 />
 <img 
     align="left" 
-    alt="Docker"
-    title="Docker" 
+    alt="DOCKER"
+    title="DOCKER" 
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
@@ -46,7 +46,7 @@ Meu objetivo é construir uma carreira sólida na área de dados, atuando com an
 <img 
     align="left" 
     alt="JUPYTER"
-    title="jUPYTER" 
+    title="JUPYTER" 
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" 
@@ -93,16 +93,16 @@ Meu objetivo é construir uma carreira sólida na área de dados, atuando com an
 />
 <img 
     align="left" 
-    alt="Git" 
-    title="Git"
+    alt="GIT" 
+    title="GIT"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 <img 
     align="left" 
-    alt="Python" 
-    title="Python"
+    alt="PYTHON" 
+    title="PYTHON"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
