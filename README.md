@@ -1,6 +1,6 @@
 # 👨‍💻 Pedro Monteiro
 
-**`ANALISTA DE DADOS`**
+**`CIENTISTA DE DADOS`**
 
 Me chamo Pedro Davi Monteiro, tenho 23 anos e atualmente estou cursando Ciência de Dados. Tenho grande interesse em transformar dados em insights estratégicos e soluções inteligentes, com foco em análise de dados, machine learning e inteligência artificial.
 
