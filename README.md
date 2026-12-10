@@ -27,10 +27,11 @@ Graduando em **Ciência de Dados**, focado em transformar dados brutos em **pipe
 | Projeto | O que resolve | Stack & Destaques |
 | :--- | :--- | :--- |
 | **[Maestro](https://github.com/pedrombz/maestro)** | Orquestrador leve de pipelines ETL em Python com painel de observabilidade em tempo real e agente IA multiestágio para classificação de retrancas de telejornal. | `Python` `Streamlit` `SQLite WAL` `Gemini API` `APScheduler` `CI` `SECURITY.md` — subprocessos isolados, hot-reload e alertas Webhook/SMTP. |
+| **[RadarVagasDados](https://github.com/pedrombz/radar-vagas-dados)** | Bot autônomo no Telegram que coleta vagas em tempo real de APIs públicas (Greenhouse, Lever, Ashby, SmartRecruiters, Remotive, RemoteOK, GitHub BR), deduplica em SQLite e filtra por senioridade, modalidade e stack com resumo via Gemini. | `Python` `Async httpx` `Telegram Bot` `SQLite WAL` `Gemini API` `Pydantic v2` `Pytest` `CI` — proteção SSRF, rate limiting e mini-CRM de candidaturas no chat. |
 | **[Análise de Inscrições — IFCE](https://github.com/pedrombz/analise-inscricoes-ifce)** | Pipeline modular que extrai listas públicas em PDF, valida integridade sem expor PII (LGPD), gera indicadores estatísticos e gráficos reproduzíveis. | `Python` `PyMuPDF` `Pandas` `Matplotlib` `Pytest` `CI` — 743 registros em 6 polos, gerador de PDF sintético e proteção contra *CSV Formula Injection*. |
 | **[Análise de Vendas — Python & Power BI](https://github.com/pedrombz/analise-vendas-power-bi)** | Fluxo completo de análise comercial: ETL modular em Python/Pandas com validação de schema e métricas financeiras alimentando um dashboard executivo de 3 páginas. | `Python` `Pandas` `Power BI` `DAX` `Power Query` `Pytest` `CI` — cálculo de receita, lucro, margem, ticket médio e proteção contra *Excel Formula Injection*. |
 
-> **Laboratório privado (em evolução):** bots autônomos no Telegram com LangGraph + Gemini + SQLite para geração/revisão de conteúdo técnico (Human-in-the-Loop) e radares automatizados de vagas de Dados e Jornalismo.
+> **Laboratório privado (em evolução):** agente multi-agente no LangGraph + Nano Banana para conteúdo técnico no LinkedIn (Human-in-the-Loop) e radar dedicado de vagas de Jornalismo.
 
 ---
 
