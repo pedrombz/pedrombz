@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="184" viewBox="0 0 388 184" role="img" aria-label="BI &amp; Ciência de Dados">
+  <rect x="0.5" y="0.5" width="387" height="183" rx="14" fill="#F8FAFC" stroke="#DCE4EE" stroke-width="1"/>
+  <rect x="22" y="0.5" width="72" height="2.5" rx="1.25" fill="#D97706"/>
+
+  <rect x="22" y="22" width="36" height="36" rx="10" fill="rgba(217, 119, 6, 0.10)" stroke="rgba(217, 119, 6, 0.28)" stroke-width="1"/>
+  <g transform="translate(22, 22)">
+    <rect x="10" y="19" width="4" height="7" rx="1" fill="#D97706"/><rect x="16" y="14" width="4" height="12" rx="1" fill="#D97706"/><rect x="22" y="10" width="4" height="16" rx="1" fill="#D97706"/>
+  </g>
+  <text x="366" y="44" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">02</text>
+
+  <text x="22" y="84" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0F172A">BI &amp; Ciência de Dados</text>
+  <text x="22" y="108" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">Modelagem analítica, estatística descritiva e</text>
+  <text x="22" y="127" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">dashboards executivos orientados à decisão.</text>
+
+  <line x1="22" y1="146" x2="366" y2="146" stroke="#E8EEF5" stroke-width="1"/>
+  <text x="22" y="166" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#D97706">Power BI · DAX · Power Query · Pandas</text>
+</svg>

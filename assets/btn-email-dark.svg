@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="38" viewBox="0 0 169 38" role="img" aria-label="Entrar em contato">
+  <rect x="0.5" y="0.5" width="168" height="37" rx="10" fill="rgba(56, 189, 248, 0.12)" stroke="rgba(56, 189, 248, 0.32)" stroke-width="1"/>
+  <rect x="13" y="13" width="16" height="12" rx="2.5" fill="none" stroke="#38BDF8" stroke-width="1.6"/><path d="M14.5 14.8l6.5 4.8 6.5-4.8" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="23.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">Entrar em contato</text>
+</svg>

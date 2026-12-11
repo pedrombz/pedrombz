@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="154" viewBox="0 0 560 154" role="img" aria-label="Qualidade, DevOps &amp; Segurança">
+  <rect x="0.5" y="0.5" width="559" height="153" rx="14" fill="#111722" stroke="#233044" stroke-width="1"/>
+  <circle cx="29" cy="30" r="4.5" fill="#34D399"/>
+  <text x="42" y="34.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F1F5F9">Qualidade, DevOps &amp; Segurança</text>
+  <text x="42" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">Automação de testes, tipagem e conformidade</text>
+  <rect x="22.0" y="74.0" width="53" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="34.0" cy="87.5" r="3" fill="#34D399"/>
+  <text x="43.0" y="91.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">Git</text>
+  <rect x="83.0" y="74.0" width="128" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="95.0" cy="87.5" r="3" fill="#34D399"/>
+  <text x="104.0" y="91.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">GitHub Actions</text>
+  <rect x="219.0" y="74.0" width="74" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="231.0" cy="87.5" r="3" fill="#34D399"/>
+  <text x="240.0" y="91.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">Docker</text>
+  <rect x="301.0" y="74.0" width="74" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="313.0" cy="87.5" r="3" fill="#34D399"/>
+  <text x="322.0" y="91.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">Pytest</text>
+  <rect x="383.0" y="74.0" width="60" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="395.0" cy="87.5" r="3" fill="#34D399"/>
+  <text x="404.0" y="91.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">Ruff</text>
+  <rect x="22.0" y="109.0" width="60" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="34.0" cy="122.5" r="3" fill="#34D399"/>
+  <text x="43.0" y="126.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">Mypy</text>
+  <rect x="90.0" y="109.0" width="101" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="102.0" cy="122.5" r="3" fill="#34D399"/>
+  <text x="111.0" y="126.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">Dependabot</text>
+  <rect x="199.0" y="109.0" width="204" height="27" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
+  <circle cx="211.0" cy="122.5" r="3" fill="#34D399"/>
+  <text x="220.0" y="126.3" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#CBD5E1">LGPD &amp; Security by Design</text>
+</svg>

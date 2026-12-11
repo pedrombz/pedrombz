@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="187" height="38" viewBox="0 0 187 38" role="img" aria-label="Repositórios públicos">
+  <rect x="0.5" y="0.5" width="186" height="37" rx="10" fill="#111722" stroke="#233044" stroke-width="1"/>
+  <path d="M15 12h10a2 2 0 0 1 2 2v12l-4-2.5L19 26l-4-2.5V12Z" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="36" y="23.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">Repositórios públicos</text>
+</svg>
