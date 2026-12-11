@@ -4,59 +4,43 @@
       <rect x="0.5" y="0.5" width="559" height="273" rx="14"/>
     </clipPath>
     <radialGradient id="glow-vendas-powerbi" cx="92%" cy="8%" r="55%">
-      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <g clip-path="url(#card-vendas-powerbi)">
-    <rect width="560" height="274" fill="#111722"/>
+    <rect width="560" height="274" fill="#0A101F"/>
     <rect width="560" height="274" fill="url(#glow-vendas-powerbi)"/>
-    <rect x="0" y="0" width="560" height="2.5" fill="#FBBF24" opacity="0.85"/>
+    <rect x="0" y="0" width="560" height="2.5" fill="#FBBF24" opacity="0.88"/>
 
-    <!-- Top Category & Status Row -->
-    <rect x="24" y="20" width="167" height="22" rx="6" fill="rgba(251, 191, 36, 0.12)" stroke="rgba(251, 191, 36, 0.32)" stroke-width="1"/>
-    <text x="34" y="34.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4" fill="#FBBF24">04 · COMMERCIAL BI &amp; ETL</text>
+    <rect x="24" y="20" width="167" height="22" rx="6" fill="rgba(251,191,36,0.12)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+    <text x="34" y="34.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="600" letter-spacing="0.4" fill="#FBBF24">04 · COMMERCIAL BI &amp; ETL</text>
 
-    <!-- CI + SECURITY pill -->
-    <rect x="384" y="20" width="120" height="22" rx="6" fill="rgba(52, 211, 153, 0.12)" stroke="rgba(52, 211, 153, 0.32)" stroke-width="1"/>
-    <circle cx="395" cy="31" r="3" fill="#34D399"/>
-    <text x="403" y="34.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#34D399">CI · SECURITY.md</text>
+    <rect x="384" y="20" width="120" height="22" rx="6" fill="rgba(16,185,129,0.13)" stroke="rgba(16,185,129,0.34)" stroke-width="1"/>
+    <circle cx="395" cy="31" r="3" fill="#10B981"/>
+    <text x="403" y="34.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="600" fill="#10B981">CI · SECURITY.md</text>
 
-    <!-- External Arrow -->
-    <rect x="512" y="20" width="24" height="22" rx="6" fill="#161E2E" stroke="#233044" stroke-width="1"/>
+    <rect x="512" y="20" width="24" height="22" rx="6" fill="#111A2E" stroke="#1E293B" stroke-width="1"/>
     <path d="M521 34l6-6m0 0h-4.5m4.5 0v4.5" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Icon + Title Block -->
-    <rect x="24" y="58" width="42" height="42" rx="11" fill="rgba(251, 191, 36, 0.12)" stroke="rgba(251, 191, 36, 0.32)" stroke-width="1"/>
+    <rect x="24" y="58" width="42" height="42" rx="11" fill="rgba(251,191,36,0.12)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
     <g transform="translate(24, 58)">
       <rect x="10" y="23" width="4.5" height="9" rx="1.2" fill="#FBBF24" opacity="0.55"/><rect x="17" y="18" width="4.5" height="14" rx="1.2" fill="#FBBF24" opacity="0.8"/><rect x="24" y="12" width="4.5" height="20" rx="1.2" fill="#FBBF24"/><path d="M11 17l7-4.5 6-2.5 5-3" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <text x="78" y="77" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F1F5F9">Análise de Vendas — Power BI</text>
-    <text x="78" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#64748B">ETL em Python/Pandas + Dashboard Executivo de 3 páginas</text>
+    <text x="78" y="77" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">Análise de Vendas — Power BI</text>
+    <text x="78" y="96" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="500" fill="#64748B">ETL em Python/Pandas + Dashboard Executivo de 3 páginas</text>
 
-    <!-- Description -->
-    <text x="24" y="144" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#94A3B8">Fluxo ponta a ponta de análise comercial: validação de schema</text>
-    <text x="24" y="163" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#94A3B8">e cálculo financeiro em Python alimentando modelagem analítica</text>
-    <text x="24" y="182" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#94A3B8">com Power Query e medidas DAX para tomada de decisão.</text>
+    <text x="24" y="144" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.2" fill="#94A3B8">Fluxo ponta a ponta de análise comercial: validação de schema</text>
+    <text x="24" y="163" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.2" fill="#94A3B8">e cálculo financeiro em Python alimentando modelagem analítica</text>
+    <text x="24" y="182" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.2" fill="#94A3B8">com Power Query e medidas DAX para tomada de decisão.</text>
 
-    <!-- Engineering Highlight Strip -->
     <rect x="24" y="196" width="3" height="18" rx="1.5" fill="#FBBF24"/>
-    <text x="34" y="209" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500" fill="#F1F5F9">Receita, lucro, margem &amp; ticket médio · Anti-Injection</text>
+    <text x="34" y="209" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="500" fill="#F8FAFC">Receita, lucro, margem &amp; ticket médio · Anti-Injection</text>
 
-    <!-- Tech Stack Chips -->
-    <rect x="24.0" y="228.0" width="59" height="25" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
-  <text x="34.0" y="244.2" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Python</text>
-  <rect x="90.0" y="228.0" width="59" height="25" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
-  <text x="100.0" y="244.2" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Pandas</text>
-  <rect x="156.0" y="228.0" width="72" height="25" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
-  <text x="166.0" y="244.2" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Power BI</text>
-  <rect x="235.0" y="228.0" width="40" height="25" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
-  <text x="245.0" y="244.2" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">DAX</text>
-  <rect x="282.0" y="228.0" width="92" height="25" rx="6" fill="#162032" stroke="#263449" stroke-width="1"/>
-  <text x="292.0" y="244.2" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Power Query</text>
+    <rect x="24.0" y="228" width="59" height="25" rx="6" fill="#111A2E" stroke="#23324D" stroke-width="1"/><text x="34.0" y="244.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Python</text><rect x="90.0" y="228" width="59" height="25" rx="6" fill="#111A2E" stroke="#23324D" stroke-width="1"/><text x="100.0" y="244.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Pandas</text><rect x="156.0" y="228" width="72" height="25" rx="6" fill="#111A2E" stroke="#23324D" stroke-width="1"/><text x="166.0" y="244.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Power BI</text><rect x="235.0" y="228" width="40" height="25" rx="6" fill="#111A2E" stroke="#23324D" stroke-width="1"/><text x="245.0" y="244.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">DAX</text><rect x="282.0" y="228" width="92" height="25" rx="6" fill="#111A2E" stroke="#23324D" stroke-width="1"/><text x="292.0" y="244.2" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Power Query</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="559" height="273" rx="14" fill="none" stroke="#233044" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="559" height="273" rx="14" fill="none" stroke="#1E293B" stroke-width="1"/>
 </svg>

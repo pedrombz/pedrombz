@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="191" height="38" viewBox="0 0 191 38" role="img" aria-label="Projetos em destaque">
-  <rect x="0.5" y="0.5" width="190" height="37" rx="10" fill="#F8FAFC" stroke="#DCE4EE" stroke-width="1"/>
-  <path d="M21 12v13m0 0l-4.5-4.5M21 25l4.5-4.5" fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="36" y="23.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Projetos em destaque</text>
-</svg>
