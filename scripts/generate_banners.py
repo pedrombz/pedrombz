@@ -1,7 +1,7 @@
-"""Generate Synthwave Dark & Light header banners + side avatar for pedrombz profile.
+"""Generate clean, minimal Dark & Light header banners + side photo for pedrombz.
 
-Inspired by Houria-hs's iconic retrowave banner, tailored to Pedro Davi Monteiro's
-Data Science, Data Engineering & Applied AI brand in Electric Cyan & Cyber Indigo.
+No neon glows, no chrome gradients, no AI-slop aesthetics — crisp editorial
+geometry inspired by GitHub's native palette and Houria-hs's clean composition.
 
 Usage:
   uv run --with pillow python scripts/generate_banners.py
@@ -10,12 +10,10 @@ Usage:
 from __future__ import annotations
 
 import base64
-import math
-import random
 import subprocess
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ART_DIR = ROOT_DIR / "art"
@@ -43,220 +41,122 @@ def build_grid_svg(width: int, height: int, horizon_y: int, line_color: str, opa
     lines: list[str] = []
     cx = width * 0.50
 
-    # Horizontal perspective lines (exponentially denser near horizon)
-    num_h = 14
+    num_h = 12
     for i in range(num_h):
-        t = (i / (num_h - 1)) ** 2.15
+        t = (i / (num_h - 1)) ** 2.1
         y = horizon_y + t * (height - horizon_y)
         op = opacity * (0.35 + 0.65 * t)
         lines.append(
             f'<line x1="0" y1="{y:.1f}" x2="{width}" y2="{y:.1f}" '
-            f'stroke="{line_color}" stroke-width="1.35" opacity="{op:.2f}"/>'
+            f'stroke="{line_color}" stroke-width="1" opacity="{op:.2f}"/>'
         )
 
-    # Vertical perspective rays fanning out from vanishing point on horizon
-    num_v = 34
-    spread = width * 2.1
+    num_v = 30
+    spread = width * 2.0
     for i in range(-num_v // 2, num_v // 2 + 1):
         frac = i / (num_v // 2)
         bx = cx + frac * spread
         tx = cx + frac * (width * 0.30)
         lines.append(
             f'<line x1="{tx:.1f}" y1="{horizon_y}" x2="{bx:.1f}" y2="{height}" '
-            f'stroke="{line_color}" stroke-width="1.3" opacity="{opacity * 0.85:.2f}"/>'
+            f'stroke="{line_color}" stroke-width="1" opacity="{opacity * 0.85:.2f}"/>'
         )
 
     return "\n    ".join(lines)
 
 
-def build_stars_svg(width: int, horizon_y: int) -> str:
-    rng = random.Random(42)
-    stars: list[str] = []
-    for _ in range(95):
-        x = rng.uniform(12, width - 12)
-        y = rng.uniform(10, horizon_y - 12)
-        r = rng.choice([0.8, 1.0, 1.2, 1.5, 1.8])
-        op = rng.uniform(0.30, 0.95)
-        col = rng.choice(["#FFFFFF", "#E0F2FE", "#C4B5FD", "#7DD3FC"])
-        stars.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{col}" opacity="{op:.2f}"/>')
-    return "\n    ".join(stars)
-
-
 def build_banner_svg(mode: str, avatar_uri: str) -> str:
-    w, h = 1600, 380
-    horizon_y = 228
-    sun_cx, sun_cy, sun_r = 1310, 212, 126
+    w, h = 1600, 360
+    horizon_y = 218
 
     if mode == "dark":
-        sky_stops = (
-            '<stop offset="0%" stop-color="#060818"/>'
-            '<stop offset="52%" stop-color="#11163A"/>'
-            '<stop offset="100%" stop-color="#22144C"/>'
-        )
-        ground_stops = (
-            '<stop offset="0%" stop-color="#140D33"/>'
-            '<stop offset="35%" stop-color="#0B0F28"/>'
-            '<stop offset="100%" stop-color="#060916"/>'
-        )
-        sun_stops = (
-            '<stop offset="0%" stop-color="#67E8F9"/>'
-            '<stop offset="48%" stop-color="#38BDF8"/>'
-            '<stop offset="100%" stop-color="#818CF8"/>'
-        )
-        sun_cut_color = "#1A1344"
-        horizon_color = "#22D3EE"
-        grid_color = "#38BDF8"
-        grid_opacity = 0.62
-        title_fill = "url(#titleChrome)"
-        title_glow = "url(#neonGlow)"
-        subtitle_color = "#BAE6FD"
-        footer_text_color = "#CBD5E1"
-        bezel_grad_1, bezel_grad_2 = "#22D3EE", "#818CF8"
-        frame_bg = "#0A1024"
-        stars = build_stars_svg(w, horizon_y)
-        horizon_glow_op = "0.55"
-    else:
-        sky_stops = (
-            '<stop offset="0%" stop-color="#EEF2FF"/>'
-            '<stop offset="55%" stop-color="#E0F2FE"/>'
-            '<stop offset="100%" stop-color="#DDD6FE"/>'
-        )
-        ground_stops = (
-            '<stop offset="0%" stop-color="#E0E7FF"/>'
-            '<stop offset="45%" stop-color="#EFF6FF"/>'
-            '<stop offset="100%" stop-color="#F8FAFC"/>'
-        )
-        sun_stops = (
-            '<stop offset="0%" stop-color="#38BDF8"/>'
-            '<stop offset="55%" stop-color="#6366F1"/>'
-            '<stop offset="100%" stop-color="#A855F7"/>'
-        )
-        sun_cut_color = "#E0E7FF"
-        horizon_color = "#0284C7"
-        grid_color = "#6366F1"
-        grid_opacity = 0.42
-        title_fill = "#0F172A"
-        title_glow = "url(#softShadow)"
-        subtitle_color = "#1E3A5F"
-        footer_text_color = "#334155"
-        bezel_grad_1, bezel_grad_2 = "#0284C7", "#7C3AED"
+        sky_top, sky_bot = "#0D1117", "#161B22"
+        ground_top, ground_bot = "#12171E", "#0D1117"
+        horizon_color = "#58A6FF"
+        grid_color = "#30363D"
+        grid_opacity = 0.85
+        title_color = "#F0F6FC"
+        subtitle_color = "#8B949E"
+        footer_text_color = "#8B949E"
+        frame_border = "#30363D"
         frame_bg = "#FFFFFF"
-        stars = ""
-        horizon_glow_op = "0.28"
-
-    # Horizontal retro synthwave stripes cutting lower half of the sun
-    stripe_ys = [196, 214, 232, 249, 265, 280]
-    stripe_hs = [5, 7, 9, 11, 13, 15]
-    sun_stripes = "\n      ".join(
-        f'<rect x="{sun_cx - sun_r - 10}" y="{sy}" width="{sun_r * 2 + 20}" height="{sh}" fill="{sun_cut_color}"/>'
-        for sy, sh in zip(stripe_ys, stripe_hs)
-    )
+        accent_dot = "#58A6FF"
+    else:
+        sky_top, sky_bot = "#FFFFFF", "#F6F8FA"
+        ground_top, ground_bot = "#F6F8FA", "#FFFFFF"
+        horizon_color = "#0969DA"
+        grid_color = "#D0D7DE"
+        grid_opacity = 0.85
+        title_color = "#1F2328"
+        subtitle_color = "#57606A"
+        footer_text_color = "#57606A"
+        frame_border = "#D0D7DE"
+        frame_bg = "#FFFFFF"
+        accent_dot = "#0969DA"
 
     grid_svg = build_grid_svg(w, h, horizon_y, grid_color, grid_opacity)
 
-    # Avatar square centered over the synthwave sun
-    av_size = 178
-    av_x = sun_cx - av_size // 2
-    av_y = 92
+    av_size = 184
+    av_x = 1316
+    av_y = 88
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">{sky_stops}</linearGradient>
-    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">{ground_stops}</linearGradient>
-    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">{sun_stops}</linearGradient>
-    <linearGradient id="titleChrome" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="46%" stop-color="#BAE6FD"/>
-      <stop offset="54%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#818CF8"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{sky_top}"/>
+      <stop offset="100%" stop-color="{sky_bot}"/>
     </linearGradient>
-    <linearGradient id="bezelGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="{bezel_grad_1}"/>
-      <stop offset="100%" stop-color="{bezel_grad_2}"/>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{ground_top}"/>
+      <stop offset="100%" stop-color="{ground_bot}"/>
     </linearGradient>
-    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="{horizon_color}" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="{horizon_color}" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="horizonGlow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="{horizon_color}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="{horizon_color}" stop-opacity="{horizon_glow_op}"/>
-      <stop offset="100%" stop-color="{horizon_color}" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#6366F1" flood-opacity="0.18"/>
-    </filter>
-    <filter id="frameGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="10" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="skyClip"><rect x="0" y="0" width="{w}" height="{horizon_y}"/></clipPath>
     <clipPath id="groundClip"><rect x="0" y="{horizon_y}" width="{w}" height="{h - horizon_y}"/></clipPath>
-    <clipPath id="sunClip"><circle cx="{sun_cx}" cy="{sun_cy}" r="{sun_r}"/></clipPath>
-    <clipPath id="avatarClip"><rect x="{av_x + 8}" y="{av_y + 8}" width="{av_size - 16}" height="{av_size - 16}" rx="18"/></clipPath>
+    <clipPath id="avatarClip"><rect x="{av_x + 4}" y="{av_y + 4}" width="{av_size - 8}" height="{av_size - 8}" rx="18"/></clipPath>
   </defs>
 
   <!-- Sky -->
   <rect x="0" y="0" width="{w}" height="{horizon_y}" fill="url(#sky)"/>
-  <g clip-path="url(#skyClip)">
-    {stars}
-    <!-- Sun Halo -->
-    <circle cx="{sun_cx}" cy="{sun_cy}" r="{sun_r + 70}" fill="url(#sunHalo)"/>
-    <!-- Striped Synthwave Sun -->
-    <g clip-path="url(#sunClip)">
-      <circle cx="{sun_cx}" cy="{sun_cy}" r="{sun_r}" fill="url(#sunGrad)"/>
-      {sun_stripes}
-    </g>
-  </g>
 
-  <!-- Ground + 3D Perspective Grid -->
+  <!-- Ground + Subtle Perspective Grid -->
   <rect x="0" y="{horizon_y}" width="{w}" height="{h - horizon_y}" fill="url(#ground)"/>
   <g clip-path="url(#groundClip)">
     {grid_svg}
   </g>
 
-  <!-- Glowing Horizon Line -->
-  <rect x="0" y="{horizon_y - 16}" width="{w}" height="32" fill="url(#horizonGlow)"/>
-  <line x1="0" y1="{horizon_y}" x2="{w}" y2="{horizon_y}" stroke="{horizon_color}" stroke-width="2.5"/>
+  <!-- Crisp Horizon Rule -->
+  <line x1="0" y1="{horizon_y}" x2="{w}" y2="{horizon_y}" stroke="{horizon_color}" stroke-width="2"/>
 
   <!-- Left Typography -->
-  <text x="92" y="158" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.2" fill="{title_fill}" filter="{title_glow}">Pedro Monteiro</text>
-  <text x="94" y="210" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="25" font-weight="600" letter-spacing="0.4" fill="{subtitle_color}">Data Science · Data Engineering · Applied AI</text>
+  <text x="92" y="144" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.2" fill="{title_color}">Pedro Davi Monteiro</text>
+  <text x="94" y="192" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="22" font-weight="500" fill="{subtitle_color}">Data Science · Data Engineering · Analytics · BI</text>
 
-  <!-- Framed Avatar over Sun -->
-  <rect x="{av_x}" y="{av_y}" width="{av_size}" height="{av_size}" rx="24" fill="{frame_bg}" stroke="url(#bezelGrad)" stroke-width="5" filter="url(#frameGlow)"/>
-  <image href="{avatar_uri}" x="{av_x + 8}" y="{av_y + 8}" width="{av_size - 16}" height="{av_size - 16}" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+  <!-- Clean Framed Portrait -->
+  <rect x="{av_x}" y="{av_y}" width="{av_size}" height="{av_size}" rx="22" fill="{frame_bg}" stroke="{frame_border}" stroke-width="2.5"/>
+  <image href="{avatar_uri}" x="{av_x + 4}" y="{av_y + 4}" width="{av_size - 8}" height="{av_size - 8}" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
 
-  <!-- Bottom Monospace Grid Labels -->
-  <text x="94" y="334" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="21" font-weight="600" fill="{footer_text_color}">&#9656; pedrombz/pedrombz</text>
-  <text x="1508" y="334" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="21" font-weight="600" fill="{footer_text_color}">https://github.com/pedrombz/pedrombz</text>
+  <!-- Bottom Monospace Labels -->
+  <circle cx="100" cy="307" r="4" fill="{accent_dot}"/>
+  <text x="114" y="314" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="19" font-weight="500" fill="{footer_text_color}">pedrombz/pedrombz</text>
+  <text x="1500" y="314" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="19" font-weight="500" fill="{footer_text_color}">github.com/pedrombz</text>
 </svg>
 """
 
 
 def generate_side_avatar(out_path: Path) -> None:
-    """Create a crisp rounded squircle avatar with subtle cyan/indigo glow for About Me."""
-    size = 360
-    pad = 22
+    """Create a crisp 4x supersampled rounded portrait with clean subtle border."""
+    scale = 4
+    size = 360 * scale
+    pad = 8 * scale
     inner = size - pad * 2
     canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
 
-    # Glow backdrop
-    glow = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-    gdraw = ImageDraw.Draw(glow)
-    gdraw.rounded_rectangle([pad - 4, pad - 4, size - pad + 4, size - pad + 4], radius=54, fill=(56, 189, 248, 175))
-    glow = glow.filter(ImageFilter.GaussianBlur(radius=12))
-    canvas.alpha_composite(glow)
+    draw = ImageDraw.Draw(canvas)
+    draw.rounded_rectangle(
+        [pad - 2 * scale, pad - 2 * scale, size - pad + 2 * scale, size - pad + 2 * scale],
+        radius=42 * scale,
+        fill=(48, 54, 61, 255),
+    )
 
-    # Border ring
-    bdraw = ImageDraw.Draw(canvas)
-    bdraw.rounded_rectangle([pad - 3, pad - 3, size - pad + 3, size - pad + 3], radius=52, fill=(56, 189, 248, 255))
-
-    # Cropped avatar image
     img = Image.open(AVATAR_SRC).convert("RGBA")
     side = min(img.size)
     left = (img.width - side) // 2
@@ -265,9 +165,10 @@ def generate_side_avatar(out_path: Path) -> None:
 
     mask = Image.new("L", (inner, inner), 0)
     mdraw = ImageDraw.Draw(mask)
-    mdraw.rounded_rectangle([0, 0, inner, inner], radius=48, fill=255)
+    mdraw.rounded_rectangle([0, 0, inner, inner], radius=40 * scale, fill=255)
     canvas.paste(img, (pad, pad), mask)
-    canvas.save(out_path, "PNG", optimize=True)
+    final = canvas.resize((360, 360), Image.Resampling.LANCZOS)
+    final.save(out_path, "PNG", optimize=True)
 
 
 def render_svg_to_png(edge: str, svg_text: str, png_path: Path, tmp_html: Path, width: int, height: int) -> None:
@@ -299,9 +200,8 @@ def main() -> None:
     for mode in ("dark", "light"):
         svg = build_banner_svg(mode, uri)
         out_png = ART_DIR / f"header-{mode}.png"
-        render_svg_to_png(edge, svg, out_png, tmp_dir / f"banner-{mode}.html", 1600, 380)
-        # Ensure exact 1600x380 crisp PNG and optimize file size
-        im = Image.open(out_png).crop((0, 0, 1600, 380))
+        render_svg_to_png(edge, svg, out_png, tmp_dir / f"clean-banner-{mode}.html", 1600, 360)
+        im = Image.open(out_png).crop((0, 0, 1600, 360))
         im.save(out_png, "PNG", optimize=True)
         print(f"Generated {out_png.name} ({out_png.stat().st_size / 1024:.1f} KB)")
 
