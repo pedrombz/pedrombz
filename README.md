@@ -1,71 +1,83 @@
-<!-- ===== THEME-AWARE ANIMATED TERMINAL HERO ===== -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg" />
-  <img width="100%" alt="Pedro Davi Monteiro — profile.sh --live" src="./dark.svg" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./art/header-dark.png" />
+    <img src="./art/header-light.png" alt="Pedro Davi Monteiro — Data Science, Data Engineering & Applied AI" width="100%" />
+  </picture>
+</p>
 
-<!-- ===== GITHUB STATS ===== -->
-<div align="center">
+<h1 align="center">
+  Olá, eu sou o <span style="color:#38BDF8;">Pedro Davi Monteiro</span>
+</h1>
 
-<!-- Streak — Largura Total (100%) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pedrombz&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" />
-  <img width="100%" src="https://streak-stats.demolab.com/?user=pedrombz&hide_border=true&background=FFFFFF&stroke=0891B2&ring=7C3AED&fire=059669&currStreakLabel=0891B2&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=94A3B8&titleColor=0891B2&card_width=1180" alt="Pedro Davi Monteiro GitHub Streak" />
-</picture>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Data+Science+%26+Analytics;Data+Engineering+%26+ETL;Applied+AI+%26+Multi-Agent+Systems;Power+BI+%26+Business+Intelligence;Process+Automation+%26+Pipelines" alt="Typing SVG" />
+</p>
 
-<br />
+<p align="center">
+  <img src="https://img.shields.io/github/followers/pedrombz?style=for-the-badge&logo=github&label=Followers&color=38BDF8" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/pedrombz?style=for-the-badge&logo=github&label=Stars&color=38BDF8" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=pedrombz&style=for-the-badge&color=38BDF8" alt="Profile Views" />
+</p>
 
-<!-- Stats + Top Languages — Lado a lado (49% cada) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=pedrombz&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide_border=true&amp;title_color=22D3EE&amp;icon_color=A78BFA&amp;text_color=94A3B8&amp;bg_color=0A101F&amp;card_width=500" />
-  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api?username=pedrombz&amp;show_icons=true&amp;count_private=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide_border=true&amp;title_color=0891B2&amp;icon_color=7C3AED&amp;text_color=0F172A&amp;bg_color=FFFFFF&amp;card_width=500" alt="Pedro Davi Monteiro GitHub Stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=pedrombz&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;title_color=22D3EE&amp;text_color=94A3B8&amp;bg_color=0A101F&amp;card_width=500" />
-  <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=pedrombz&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;title_color=0891B2&amp;text_color=0F172A&amp;bg_color=FFFFFF&amp;card_width=500" alt="Top Languages" />
-</picture>
+---
 
-</div>
+<h2 align="center">👨‍💻 Sobre Mim</h2>
 
-<!-- ===== CONTRIBUTION SNAKE ===== -->
-<div align="center">
+<table align="center">
+<tr>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedrombz/pedrombz/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedrombz/pedrombz/output/snake-light.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/pedrombz/pedrombz/output/snake-dark.svg" />
-</picture>
+<td width="65%" valign="top">
 
-</div>
+- 📊 Estagiário no **Núcleo de Inteligência e Dados** na **TV Jangadeiro** (ETL com Python e Pentaho, Power BI e automação).
+- 🎓 Graduando em **Ciência de Dados** (Estácio) e **Inteligência Artificial** (IFCE) em Fortaleza, CE.
+- 🛠️ Experiência prática em **Engenharia de Dados, BI e Automação**, com passagens por **B&Q Energia** e **Enel Brasil**.
+- 🤖 Construindo pipelines de dados confiáveis, dashboards executivos e **agentes de IA** (Google Gemini, LangGraph, Airflow e Streamlit).
+- 🎯 Foco em transformar dados brutos em decisões estratégicas com qualidade de engenharia (`Pytest`, `CI/CD` e `LGPD`).
+- ✨ Sempre explorando novas soluções onde Dados, Engenharia e Inteligência Artificial resolvem problemas reais.
 
-<br />
+</td>
 
-<!-- ===== SOCIAL BADGES ===== -->
-<div align="center">
+<td width="35%" align="center" valign="middle">
 
-<a href="https://www.linkedin.com/in/pedrodavimbzz/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logoColor=22D3EE&labelColor=0A101F&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBmaWxsPSIjMjJEM0VFIj48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOXgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDIDAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPg==" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;
-<a href="https://wa.me/5585997101691">
-  <img src="https://img.shields.io/badge/WhatsApp-0A101F?style=for-the-badge&logo=whatsapp&logoColor=10B981&labelColor=0A101F" alt="WhatsApp" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:pedrombz07@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=0A101F" alt="Email" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/pedrombz?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositórios-0A101F?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=0A101F" alt="Repositórios no GitHub" />
-</a>
+<img src="./art/avatar-side.png" width="175" alt="Pedro Davi Monteiro" />
 
-</div>
+</td>
 
-<br />
+</tr>
+</table>
 
-<!-- ===== FEATURED PROJECTS ===== -->
-### Projetos em destaque
+---
+
+<h2 align="center">💻 Tech Stack — Dados, IA &amp; Engenharia</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,r,postgres,mysql,sqlite,fastapi,docker,git,github,githubactions,vscode&perline=11" alt="Core Data & Engineering Icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Jupyter-0F172A?style=for-the-badge&logo=jupyter&logoColor=F97316" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=powerbi&logoColor=FBBF24" alt="Power BI" />
+  <img src="https://img.shields.io/badge/DAX_%26_Power_Query-0F172A?style=for-the-badge&logoColor=FBBF24" alt="DAX e Power Query" />
+  <img src="https://img.shields.io/badge/Tableau-0F172A?style=for-the-badge&logo=tableau&logoColor=38BDF8" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Looker_Studio-0F172A?style=for-the-badge&logo=looker&logoColor=60A5FA" alt="Looker Studio" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Apache_Airflow-0F172A?style=for-the-badge&logo=apacheairflow&logoColor=38BDF8" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Pentaho_PDI-0F172A?style=for-the-badge&logoColor=38BDF8" alt="Pentaho PDI" />
+  <img src="https://img.shields.io/badge/SQL_Server-0F172A?style=for-the-badge&logo=microsoftsqlserver&logoColor=F87171" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Google_Gemini-0F172A?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logoColor=A78BFA" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Streamlit-0F172A?style=for-the-badge&logo=streamlit&logoColor=FB7185" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/n8n-0F172A?style=for-the-badge&logo=n8n&logoColor=FB7185" alt="n8n" />
+  <img src="https://img.shields.io/badge/Pytest-0F172A?style=for-the-badge&logo=pytest&logoColor=34D399" alt="Pytest" />
+</p>
+
+---
+
+<h2 align="center">🚀 Projetos em Destaque</h2>
 
 <p align="center">
   <a href="https://github.com/pedrombz/maestro">
@@ -99,24 +111,80 @@
   </a>
 </p>
 
-<!-- ===== EXPERIENCE & EDUCATION (PROGRESSIVE DISCLOSURE) ===== -->
 <details>
-  <summary><strong>Trajetória profissional, formação acadêmica &amp; laboratório privado</strong></summary>
+  <summary><strong>Experiência profissional, formação acadêmica &amp; laboratório privado</strong></summary>
   <br />
 
   **Experiência Profissional**
   - **TV Jangadeiro** — *Estagiário, Núcleo de Inteligência e Dados* (`Ago 2026 – Presente · Fortaleza, CE`)
-    Desenvolvimento de sistema analítico interno, processos de ETL em **Python e Pentaho**, dashboards em **Power BI (DAX, Power Query, HTML/CSS)** e automação de rotinas.
+    Desenvolvimento de sistema analítico interno, processos de ETL com **Python e Pentaho**, dashboards em **Power BI (DAX, Power Query, HTML/CSS)** e automação de rotinas.
   - **B&Q Energia** — *Assistente de Tecnologia da Informação* (`Jul 2025 – Mai 2026 · Eusébio, CE`)
-    Dashboards em **Power BI**, automações em **Python e n8n**, orquestração de DAGs no **Apache Airflow**, consultas e validação em **SQL** e suporte/infraestrutura no CE, PI e RN.
+    Dashboards no **Power BI**, automações em **Python e n8n**, orquestração de DAGs no **Apache Airflow**, consultas/validação **SQL** e suporte de TI no CE, PI e RN.
   - **Enel Brasil** — *Estagiário, Planejamento e Performance* (`Ago 2024 – Jun 2025 · Fortaleza, CE`)
-    Query preventiva em **SQL** para mitigação de multas operacionais, dashboards em **Power BI**, rotinas de ETL integradas ao **SAP ERP** e automações com **Python e VBA**.
+    Query preventiva em **SQL** para mitigação de multas, dashboards em **Power BI**, ETL integrado ao **SAP ERP** e automações com **Python e VBA**.
 
   **Formação Acadêmica**
-  - **Graduação em Ciência de Dados** — Universidade Estácio de Sá *(Prev. Jul 2028)*
-  - **Graduação em Inteligência Artificial** — Instituto Federal do Ceará (IFCE) *(Prev. Jul 2029)*
+  - **Ciência de Dados** — Universidade Estácio de Sá *(Prev. Jul 2028)*
+  - **Inteligência Artificial** — Instituto Federal do Ceará · IFCE *(Prev. Jul 2029)*
 
   **Laboratório Privado (em evolução)**
-  - Estúdio multi-agente com **LangGraph + Nano Banana** (*Human-in-the-Loop*) para conteúdo técnico no LinkedIn e radar automatizado de oportunidades em Jornalismo.
+  - Estúdio multi-agente em **LangGraph + Nano Banana** (*Human-in-the-Loop*) para conteúdo técnico no LinkedIn e radar automatizado de oportunidades em Jornalismo.
 
 </details>
+
+---
+
+<h2 align="center">📈 GitHub Analytics</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=pedrombz&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=7DD3FC&sideLabels=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" />
+    <img src="https://streak-stats.demolab.com?user=pedrombz&hide_border=true&background=FFFFFF&ring=0284C7&fire=0284C7&currStreakLabel=0284C7&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub Streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedrombz&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedrombz&theme=default" alt="GitHub Activity Graph" />
+  </picture>
+</p>
+
+---
+
+<h2 align="center">🐍 Contribution Graph</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedrombz/pedrombz/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedrombz/pedrombz/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/pedrombz/pedrombz/output/snake-dark.svg" alt="Snake animation" />
+  </picture>
+</p>
+
+---
+
+<h2 align="center">🌐 Vamos nos Conectar</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedrodavimbzz/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://wa.me/5585997101691">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="mailto:pedrombz07@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/pedrombz?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  Até o próximo commit 🚀
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:38BDF8,100:818CF8&height=140&section=footer" alt="Footer wave" />
+</p>
