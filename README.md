@@ -20,21 +20,18 @@
 
 <h2 align="center">About Me</h2>
 
-<table align="center">
-  <tr>
-    <td width="70%" valign="middle">
+<img align="right" width="168" src="./art/avatar-side.png" alt="Pedro Davi Monteiro" />
 
-- 🎓 Dual B.Sc. student in **Data Science** (Estácio) and **Artificial Intelligence** (IFCE).
-- 💼 **2+ years of experience** working across Data, Analytics, and Technology.
-- ⚙️ Focused on building reliable **ETL pipelines**, **analytical models**, **BI dashboards**, and **applied AI automation**.
-- 📍 Based in **Fortaleza, CE — Brazil** · Open to connecting on Data & AI opportunities.
+> Turning raw data into **reliable ETL pipelines**, **decision-ready BI dashboards**, **analytical models**, and **applied AI automation** — built with clean code, data validation, and production-minded engineering.
 
-    </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="./art/avatar-side.png" width="156" alt="Pedro Davi Monteiro" />
-    </td>
-  </tr>
-</table>
+<p>
+  <code>Education&nbsp;&nbsp;</code> &nbsp; Dual B.Sc. student in <strong>Data Science</strong> (Estácio) &amp; <strong>Artificial Intelligence</strong> (IFCE)<br />
+  <code>Experience&nbsp;</code> &nbsp; <strong>2+ years</strong> working across Data, Analytics, and Technology<br />
+  <code>Engineering</code> &nbsp; Data validation, automated testing (<code>pytest</code>, CI/CD) &amp; LGPD security<br />
+  <code>Location&nbsp;&nbsp;&nbsp;</code> &nbsp; <strong>Fortaleza, CE · Brazil</strong> — open to Data &amp; AI opportunities
+</p>
+
+<br clear="right" />
 
 <h2 align="center">Tech Stack</h2>
 

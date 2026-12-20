@@ -246,33 +246,28 @@ def build_footer_svg(mode: str) -> str:
 """
 
 
-def generate_side_avatar(out_path: Path) -> None:
-    """Create a crisp 4x supersampled rounded portrait with clean subtle border."""
-    scale = 4
-    size = 360 * scale
-    pad = 8 * scale
-    inner = size - pad * 2
-    canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+def generate_side_avatar(edge: str, tmp_dir: Path, out_path: Path) -> None:
+    """Create a crisp 400x400 circular portrait with subtle editorial double ring."""
+    import base64
 
-    draw = ImageDraw.Draw(canvas)
-    draw.rounded_rectangle(
-        [pad - 2 * scale, pad - 2 * scale, size - pad + 2 * scale, size - pad + 2 * scale],
-        radius=42 * scale,
-        fill=(48, 54, 61, 255),
-    )
-
-    img = Image.open(AVATAR_SRC).convert("RGBA")
-    side = min(img.size)
-    left = (img.width - side) // 2
-    top = (img.height - side) // 2
-    img = img.crop((left, top, left + side, top + side)).resize((inner, inner), Image.Resampling.LANCZOS)
-
-    mask = Image.new("L", (inner, inner), 0)
-    mdraw = ImageDraw.Draw(mask)
-    mdraw.rounded_rectangle([0, 0, inner, inner], radius=40 * scale, fill=255)
-    canvas.paste(img, (pad, pad), mask)
-    final = canvas.resize((360, 360), Image.Resampling.LANCZOS)
-    final.save(out_path, "PNG", optimize=True)
+    uri = "data:image/jpeg;base64," + base64.b64encode(AVATAR_SRC.read_bytes()).decode("ascii")
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <clipPath id="c"><circle cx="200" cy="200" r="182"/></clipPath>
+    <radialGradient id="vignette" cx="50%" cy="46%" r="54%">
+      <stop offset="72%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.14"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="196" fill="none" stroke="#2F81F7" stroke-width="2.5" opacity="0.72"/>
+  <circle cx="200" cy="200" r="188" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <image href="{uri}" x="18" y="18" width="364" height="364" preserveAspectRatio="xMidYMid slice" clip-path="url(#c)"/>
+  <circle cx="200" cy="200" r="182" fill="url(#vignette)"/>
+  <circle cx="200" cy="200" r="182" fill="none" stroke="#30363D" stroke-width="1.5" opacity="0.65"/>
+</svg>"""
+    render_svg_to_png(edge, svg, out_path, tmp_dir / "avatar-circle.html", 400, 400)
+    im = Image.open(out_path).crop((0, 0, 400, 400))
+    im.save(out_path, "PNG", optimize=True)
 
 
 def render_svg_to_png(edge: str, svg_text: str, png_path: Path, tmp_html: Path, width: int, height: int) -> None:
@@ -317,9 +312,9 @@ def main() -> None:
             fim.save(fout_png, "PNG", optimize=True)
             print(f"Generated {fout_png.name} ({fout_png.stat().st_size / 1024:.1f} KB)")
 
-    side_path = ART_DIR / "avatar-side.png"
-    generate_side_avatar(side_path)
-    print(f"Generated {side_path.name} ({side_path.stat().st_size / 1024:.1f} KB)")
+        side_path = ART_DIR / "avatar-side.png"
+        generate_side_avatar(edge, tmp_dir, side_path)
+        print(f"Generated {side_path.name} ({side_path.stat().st_size / 1024:.1f} KB)")
 
 
 if __name__ == "__main__":
