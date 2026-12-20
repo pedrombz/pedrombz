@@ -20,18 +20,37 @@
 
 <h2 align="center">About Me</h2>
 
-<img align="right" width="168" src="./art/avatar-side.png" alt="Pedro Davi Monteiro" />
-
-> Turning raw data into **reliable ETL pipelines**, **decision-ready BI dashboards**, **analytical models**, and **applied AI automation** — built with clean code, data validation, and production-minded engineering.
-
-<p>
-  <code>Education&nbsp;&nbsp;</code> &nbsp; Dual B.Sc. student in <strong>Data Science</strong> (Estácio) &amp; <strong>Artificial Intelligence</strong> (IFCE)<br />
-  <code>Experience&nbsp;</code> &nbsp; <strong>2+ years</strong> working across Data, Analytics, and Technology<br />
-  <code>Engineering</code> &nbsp; Data validation, automated testing (<code>pytest</code>, CI/CD) &amp; LGPD security<br />
-  <code>Location&nbsp;&nbsp;&nbsp;</code> &nbsp; <strong>Fortaleza, CE · Brazil</strong> — open to Data &amp; AI opportunities
+<p align="center">
+  I turn raw data into <strong>reliable pipelines</strong>, <strong>decision-ready dashboards</strong>, and <strong>practical AI solutions</strong>.<br />
+  My work combines analytical thinking with solid engineering: clean code, validated data, and automation that holds up in production.
 </p>
 
-<br clear="right" />
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <sub><strong>EDUCATION</strong></sub><br />
+      Data Science &amp; AI<br />
+      <sub>B.Sc. · Estácio &amp; IFCE</sub>
+    </td>
+    <td align="center" width="25%">
+      <sub><strong>EXPERIENCE</strong></sub><br />
+      <strong>2+ years</strong><br />
+      <sub>Data, Analytics &amp; Technology</sub>
+    </td>
+    <td align="center" width="25%">
+      <sub><strong>FOCUS</strong></sub><br />
+      ETL · BI · Analytics<br />
+      <sub>Applied AI &amp; Automation</sub>
+    </td>
+    <td align="center" width="25%">
+      <sub><strong>LOCATION</strong></sub><br />
+      Fortaleza, CE<br />
+      <sub>Brazil · Open to remote</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Currently open to <strong>Data Analyst</strong>, <strong>Data Engineer</strong>, and <strong>Data Scientist</strong> opportunities.</sub></p>
 
 <h2 align="center">Tech Stack</h2>
 
