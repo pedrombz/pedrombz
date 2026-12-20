@@ -39,8 +39,8 @@
     </td>
     <td align="center" width="25%">
       <sub><strong>FOCUS</strong></sub><br />
-      ETL · BI · Analytics<br />
-      <sub>Applied AI &amp; Automation</sub>
+      Artificial Intelligence<br />
+      <sub>Data Science · Data Engineering</sub>
     </td>
     <td align="center" width="25%">
       <sub><strong>LOCATION</strong></sub><br />
