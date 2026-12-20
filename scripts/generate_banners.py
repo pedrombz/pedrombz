@@ -312,9 +312,6 @@ def main() -> None:
             fim.save(fout_png, "PNG", optimize=True)
             print(f"Generated {fout_png.name} ({fout_png.stat().st_size / 1024:.1f} KB)")
 
-        side_path = ART_DIR / "avatar-side.png"
-        generate_side_avatar(edge, tmp_dir, side_path)
-        print(f"Generated {side_path.name} ({side_path.stat().st_size / 1024:.1f} KB)")
 
 
 if __name__ == "__main__":
